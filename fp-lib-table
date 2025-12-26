@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "TOCOS G43BT-B103")(type "KiCad")(uri "${KIPRJMOD}/lib of added footprint/TOCOS G43BT-B103 - custom made/TOCOS G43BT-B103.pretty")(options "")(descr ""))
+  (lib (name "MIC5209-4")(type "KiCad")(uri "${KIPRJMOD}/lib of added footprint/MIC5209-4.pretty")(options "")(descr ""))
+  (lib (name "Stuff")(type "KiCad")(uri "${KIPRJMOD}/lib of added footprint/MIC5209-4.2YS/Stuff.pretty")(options "")(descr ""))
+)
