@@ -1,0 +1,16 @@
+.ICL7660ACBAZA :1 ;The ICL7660S and ICL7660A Super Voltage Converters are monolithic CMOS voltage conversion ICs that guarantee significant performance advantages over other similar devices. They are direct replacements for the industry standard ICL7660 offering an extended operating supply voltage range up to 12V, with lower supply current. A Frequency Boost pin has been incorporated to enable the user to achieve lower output impedance despite using smaller capacitors. All improvements are highlighted in the Electrical Spec
+SOIC127P600X175-8N
+*STM IC
+*NGS
+*PLB 1="NC" 2="CAP+" 3="GND" 4="CAP-" 5="VOUT" 6="LV" 7="OSC" 8="V+"
+*MXP 8
+*DFN ICL7660ACBAZA
+~!TME Electronic Components Part Number (-)
+~!TME Electronic Components Price/Stock (-)
+~!Manufacturer_Name (Renesas Electronics)
+~!Manufacturer_Part_Number (ICL7660ACBAZA)
+~!Link Datasheet (https://www.renesas.com/en-us/www/doc/datasheet/icl7660s-a.pdf)
+~!Height (1.75mm)
+~!3D_Model (ICL7660ACBAZA)
+ICL7660ACBAZA
+1.1!U 2.1!U 3.1!U 4.1!U 8.1!U 7.1!U 6.1!U 5.1!U 

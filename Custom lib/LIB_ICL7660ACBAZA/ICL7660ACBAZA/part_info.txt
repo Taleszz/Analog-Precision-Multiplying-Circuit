@@ -1,0 +1,9 @@
+Manufacturer=Renesas Electronics
+PartNumber=ICL7660ACBAZA
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=8
+Version=4.1
+Released=2019-12-30 13:17:55
+Downloaded=2025-11-01 16:17:36
+3D=Y
